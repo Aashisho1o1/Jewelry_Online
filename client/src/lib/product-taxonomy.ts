@@ -14,7 +14,7 @@ export const SHOP_FACETS: Array<{
   description: string;
 }> = [
   { key: 'occasion', label: 'Occasion', description: 'Birthday, anniversary, festive and daily wear picks.' },
-  { key: 'recipient', label: 'Recipient', description: 'Find gifts for her, mother, sister and more.' },
+  { key: 'recipient', label: 'Recipient', description: 'Find gifts for her, him, mother, father and more.' },
   { key: 'style', label: 'Style', description: 'Minimal, statement, classic and stacking-friendly pieces.' },
   { key: 'metal', label: 'Metal', description: 'Browse by silver, plating and finish.' },
   { key: 'color', label: 'Color', description: 'Shop tones that match outfits and personal style.' },

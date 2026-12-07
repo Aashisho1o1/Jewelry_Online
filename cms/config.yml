@@ -120,7 +120,7 @@ collections:
         multiple: true
         required: false
         hint: "Used by the gift guide"
-        options: ["Her","Mother","Sister","Wife"]
+        options: ["Her","Mother","Sister","Wife","Him","Husband","Father","Brother"]
       - label: "More: Style"
         name: "styles"
         widget: "select"

@@ -18,6 +18,7 @@ import {
 
 const QUICK_LINKS = [
   { label: 'For Her', href: '/shop-by/recipient/her' },
+  { label: 'For Him', href: '/shop-by/recipient/him' },
   { label: 'Birthday', href: '/shop-by/occasion/birthday' },
   { label: 'Anniversary', href: '/shop-by/occasion/anniversary' },
   { label: 'Under NPR 2,500', href: '/collections?price=under-2500' },

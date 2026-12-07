@@ -20,6 +20,7 @@ const STATIC_PAGES = [
   { loc: '/shop-by/occasion/anniversary', priority: '0.7', changefreq: 'weekly' },
   { loc: '/shop-by/recipient/her', priority: '0.7', changefreq: 'weekly' },
   { loc: '/shop-by/recipient/mother', priority: '0.7', changefreq: 'weekly' },
+  { loc: '/shop-by/recipient/him', priority: '0.7', changefreq: 'weekly' },
   { loc: '/shop-by/style/minimal', priority: '0.6', changefreq: 'weekly' },
   { loc: '/shop-by/price/under-2500', priority: '0.6', changefreq: 'weekly' },
   { loc: '/shop-by/price/2500-5000', priority: '0.6', changefreq: 'weekly' },
